@@ -1,4 +1,4 @@
-# [APO: Enhancing Reasoning Ability of MLLMs via Asymmetric Policy Optimization](https://arxiv.org/pdf/2506.21655)
+# View-R1: Asymmetric Policy Optimization for Difficulty-Aware Multimodal Reinforcement Learning
 
 ## Introduction
 APO, a novel framework aimed at bolstering the reasoning capabilities of multimodal large language models, is presented in this work.
